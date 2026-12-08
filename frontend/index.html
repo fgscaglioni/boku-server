@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boku GAME</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="board-section">
+      <div class="board-container">
+        <div class="board" id="board"></div>
+      </div>
+    </div>
+    <div class="info-section">
+      <table class="info-table">
+        <thead>
+          <tr>
+            <td><strong>LOCALPLAYER</strong></td>
+            <td><span id="localPlayer"></span></td>
+          </tr>
+          <tr>
+            <td><strong>Turno</strong></td>
+            <td><span id="jogador">1</span></td>
+          </tr>
+          <tr>
+            <td><strong>Status</strong></td>
+            <td><span id="estado">Aguardando movimento</span></td>
+          </tr>
+          <tr>
+            <td><strong>Numero de movimentos</strong></td>
+            <td><span id="movimentos">0</span></td>
+          </tr>
+          <tr>
+            <td><strong>Ultima jogada</strong></td>
+            <td><span id="ultima_jogada">{"column":-1,"line":-1}</span></td>
+          </tr>
+        </thead>
+      </table>
+      <button id="btnAtualizar" style="margin-top:20px">Atualizar</button>
+      <button id="btnReiniciar" style="margin-top:20px">Reiniciar</button>
+
+      <br><br><br>
+
+      <label for="txtRoom">Novo jogo</label> <br>
+      <input type="text" id="txtRoom" placeholder="Nome da sala">
+      <input type="text" id="txtPlayerName" placeholder="Nome do jogador">
+      <button id="btnJoin" style="margin-top:20px">Criar sala</button> <br><br>
+
+      <label for="rooms">Selecione uma sala</label>
+      <select name="rooms" id="rooms"></select>
+    </div>
+  </div>
+  <script src="/js/app.js"></script>
+</body>
+</html>
